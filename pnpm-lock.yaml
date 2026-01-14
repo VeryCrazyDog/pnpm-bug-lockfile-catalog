@@ -1,0 +1,45 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+catalogs:
+  default:
+    lodash:
+      specifier: ^4.17.21
+      version: 4.17.21
+    react:
+      specifier: ^19.0.0
+      version: 19.2.3
+
+importers:
+
+  .: {}
+
+  packages/bar:
+    dependencies:
+      react:
+        specifier: 'catalog:'
+        version: 19.2.3
+
+  packages/foo:
+    dependencies:
+      lodash:
+        specifier: 'catalog:'
+        version: 4.17.21
+
+packages:
+
+  lodash@4.17.21:
+    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+
+  react@19.2.3:
+    resolution: {integrity: sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA==}
+    engines: {node: '>=0.10.0'}
+
+snapshots:
+
+  lodash@4.17.21: {}
+
+  react@19.2.3: {}
